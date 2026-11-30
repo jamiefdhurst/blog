@@ -1,6 +1,6 @@
 coverage==7.17.5
 Jinja2==3.1.6
-Markdown==3.11.3
+Markdown==3.11.4
 Pillow==13.0.0
 pylint==4.1.4
 pytest==9.2.0
